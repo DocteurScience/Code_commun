@@ -1,0 +1,33 @@
+# --- À personnaliser ---
+title: Code commun
+tagline: Logiciels libres, société, industrie.
+description: Le blog personnel de JB, sur les outils qu’on partage, la société où l’on vit et les choses qu’on fabrique.
+author: JB
+image_accueil: /assets/art/crepuscule.svg # grande image en haut de l’accueil
+
+# Liens affichés sous le titre et en bas de page (une ligne par réseau).
+# Icônes prêtes : github, mastodon, instagram, x, youtube, bluesky, medium, substack
+liens:
+  - { nom: GitHub, icone: github, url: "https://github.com/DocteurScience" }
+
+# --- Réglages techniques ---
+# L'adresse du site est remplie automatiquement par GitHub Pages.
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
+theme: null # mise en page maison, voir _layouts/ et assets/style.css
+permalink: /:title/
+excerpt_separator: "<!--more-->"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+exclude: [Gemfile, Gemfile.lock, vendor]

@@ -1,0 +1,4 @@
+{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign i = include.date | date: "%-m" | minus: 1 -%}
+{%- assign jour = include.date | date: "%-d" -%}
+<time datetime="{{ include.date | date_to_xmlschema }}">{{ jour }}{% if jour == "1" %}er{% endif %} {{ mois[i] }} {{ include.date | date: "%Y" }}</time>

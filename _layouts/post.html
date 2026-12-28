@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<header class="hero" style="background-image:url({{ page.image | default: site.image_accueil | relative_url }})">
+  <div>
+    <h1>{{ page.title | smartify | escape }}</h1>
+    <p>{% if page.rubrique %}{{ page.rubrique | escape }}, {% endif %}{% include date.html date=page.date %}</p>
+  </div>
+</header>
+<article>
+  <div class="prose">{{ content }}</div>
+</article>
+{%- if page.previous or page.next %}
+<nav class="post-nav" aria-label="Autres articles">
+  {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Article précédent</small>{{ page.previous.title | smartify | escape }}</a>{% endif %}
+  {%- if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><small>Article suivant</small>{{ page.next.title | smartify | escape }}</a>{% endif %}
+</nav>
+{%- endif %}

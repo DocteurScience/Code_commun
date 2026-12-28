@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="hero" style="background-image:url({{ site.image_accueil | relative_url }})">
+  <div>
+  <h1>{{ site.tagline | smartify | escape }}</h1>
+  <p>{{ site.description | smartify | escape }}</p>
+  {% include liens.html %}
+  </div>
+</section>
+<ul class="posts">
+  {%- for post in site.posts %}
+  <li>
+    <img src="{{ post.image | default: site.image_accueil | relative_url }}" alt="">
+    <div>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | smartify | escape }}</a></h2>
+      {%- if post.rubrique %}
+      <span class="rubrique">{{ post.rubrique | escape }}</span>
+      {%- endif %}
+      <p>{{ post.description | default: post.excerpt | strip_html | strip | smartify }}</p>
+      {% include date.html date=post.date %}
+    </div>
+  </li>
+  {%- else %}
+  <li class="vide"><p>Les premiers articles arrivent bientôt.</p></li>
+  {%- endfor %}
+</ul>

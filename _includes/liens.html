@@ -1,0 +1,6 @@
+<ul class="liens">
+  {%- for l in site.liens %}
+  <li><a href="{{ l.url }}" aria-label="{{ l.nom | escape }}" title="{{ l.nom | escape }}">{% include icones/{{ l.icone }}.svg %}</a></li>
+  {%- endfor %}
+  <li><a href="{{ '/feed.xml' | relative_url }}" aria-label="Flux RSS" title="Flux RSS">{% include icones/rss.svg %}</a></li>
+</ul>
