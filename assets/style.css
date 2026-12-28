@@ -63,7 +63,6 @@ article{position:relative;max-width:860px;margin:-5.5rem auto 3.5rem;padding:cla
 .prose>:first-child{margin-top:0}.prose h2,.prose h3,.prose strong{color:var(--ink)}
 .site-footer{display:grid;gap:1.6rem;justify-items:start;background:#0a1c28;color:#fff;padding:4rem var(--g) 3rem}
 .site-footer p{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.15;font-weight:700;letter-spacing:-.025em;margin:0;max-width:18em}
-.site-footer small{font-size:.95rem;color:#b9c6ce}
 .prose code{background:var(--soft);padding:.1em .35em;border-radius:5px}
 @media(max-width:760px){.posts{margin-top:-2.5rem;gap:2rem}.hero{padding-bottom:6.5rem;min-height:440px}.posts li:nth-child(n){grid-template-columns:minmax(0,1fr)}.posts li:nth-child(n) img{grid-area:1/1;height:230px;min-height:0}.posts li:nth-child(n)>div{grid-area:2/1;margin:-1.5rem 20px 20px;position:relative}.post article,.page article{margin:-3.5rem 20px 2.5rem}.post .hero,.page .hero{min-height:300px}}
 @media(prefers-reduced-motion:reduce){.posts li>div{transition:none}}
