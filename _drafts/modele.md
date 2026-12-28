@@ -1,18 +1,16 @@
 ---
-title: "Titre de l'article"
-description: "Une phrase, affichée sur l'accueil et dans Google."
+title: "Lorem ipsum"
+description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 rubrique: Société
 image: /assets/art/societe.svg
 ---
 
-*Ceci est un exemple, à remplacer par un vrai article.*
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
-Commence par dire de quoi il est question, et pourquoi ça compte pour toi.
+## Lorem ipsum
 
-## Les faits
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
-Ce qui se passe, avec des chiffres et leurs sources.
+## Dolor sit amet
 
-## Ce que j'en pense
-
-Ton avis, et ce qui pourrait te faire changer d'avis.
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
