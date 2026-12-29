@@ -10,6 +10,6 @@ layout: default
 {%- assign texte = content | strip %}
 {%- if texte != "" %}
 <article>
-  <div class="prose">{{ content }}</div>
+  <div class="prose">{% include texte.html %}</div>
 </article>
 {%- endif %}

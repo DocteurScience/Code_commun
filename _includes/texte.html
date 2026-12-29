@@ -1,0 +1,5 @@
+{%- comment -%} Permet d'écrire /assets/photo.jpg dans un article, quelle que soit l'adresse du site. {%- endcomment -%}
+{%- assign dossier = '/assets/' | relative_url -%}
+{%- assign src = 'src="' | append: dossier -%}
+{%- assign href = 'href="' | append: dossier -%}
+{{ content | replace: '<table>', '<div class="tableau"><table>' | replace: '</table>', '</table></div>' | replace: 'src="/assets/', src | replace: 'href="/assets/', href }}

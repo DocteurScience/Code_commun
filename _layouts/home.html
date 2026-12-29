@@ -11,7 +11,7 @@ layout: default
 <ul class="posts">
   {%- for post in site.posts %}
   <li>
-    <img src="{{ post.image | default: site.image_accueil | relative_url }}" alt="">
+    <span class="cadre"><img src="{{ post.image | default: site.image_accueil | relative_url }}" alt=""></span>
     <div>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title | smartify | escape }}</a></h2>
       {%- if post.rubrique %}
