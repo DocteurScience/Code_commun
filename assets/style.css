@@ -144,4 +144,19 @@ main,.site-footer{transition:opacity .28s ease}
   .prose th,.prose td{padding:.65rem .9rem}
   .galerie{column-gap:8px}.prose .galerie img{margin-bottom:8px}
 }
+
+/* --- Grands écrans (2K, 4K) : deux colonnes d'articles --- */
+@media(min-width:1800px){
+  :root{--large:clamp(1600px,84vw,2300px)}
+  .post main,.page main{--large:1100px;--g:calc((100% - 1100px)/2)}
+  .hero{min-height:clamp(680px,58vh,1100px)}
+  .post .hero,.page .hero{min-height:clamp(480px,40vh,760px)}
+  .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .posts li:only-child{grid-column:1/-1}
+  /* Les images changent de côté une ligne sur deux. */
+  .posts li:nth-child(4n+2) .cadre{grid-column:1/8}
+  .posts li:nth-child(4n+2)>div{grid-column:7/13;margin:1.7rem 1.7rem 1.7rem 0}
+  .posts li:nth-child(4n+3) .cadre{grid-column:6/13}
+  .posts li:nth-child(4n+3)>div{grid-column:1/7;margin:1.7rem 0 1.7rem 1.7rem}
+}
 @media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important;animation:none!important}}
