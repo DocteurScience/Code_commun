@@ -3,7 +3,7 @@ title: Code commun
 tagline: Lorem ipsum dolor sit amet
 description: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 author: JB
-image_accueil: /assets/art/crepuscule.svg # grande image en haut de l’accueil
+image_accueil: /assets/art/vallee.jpg # grande image en haut de l’accueil
 
 # Liens affichés sous le titre et en bas de page (une ligne par réseau).
 # Icônes prêtes : github, mastodon, instagram, x, youtube, bluesky, medium, substack
