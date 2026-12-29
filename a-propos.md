@@ -11,4 +11,4 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliqu
 
 ---
 
-*Photo du haut du site : [vallée de Yosemite](https://unsplash.com/photos/granite-cliffs-and-waterfall-in-yosemite-M6XC789HLe8), par Aniket Deole, sur Unsplash.*
+*Photo d'illustration du site : [vallée de Yosemite](https://unsplash.com/photos/granite-cliffs-and-waterfall-in-yosemite-M6XC789HLe8), par Aniket Deole, sur Unsplash.*
